@@ -39,7 +39,7 @@ public class MainMenu extends Screen {
     @Override public boolean shouldCloseOnEsc() { return false; }
 
     private class BlackButton extends ButtonWidget {
-        BlackButton(int x, int y, Text text, Runnable action) {
+        BlackButton(int x, int y, net.minecraft.text.Text text, Runnable action) {
             super(x, y, 200, 20, text, b -> action.run(), DEFAULT_NARRATION_SUPPLIER);
         }
         @Override protected void drawIcon(DrawContext g, int mx, int my, float delta) {
